@@ -1005,6 +1005,14 @@
           "description": "通过 Trieve 爬取、嵌入、分块、搜索和检索数据集中的信息",
           "url": "https://github.com/devflowinc/trieve/tree/main/clients/mcp-server",
           "tags": ["🎖️", "📇", "☁️", "🏠", "Search"]
+        },
+        {
+          "id": 1620,
+          "name": "Altworthy",
+          "author": "robertkeus",
+          "description": "查找 Gmail 等大型科技公司应用的替代品，对比最多四款产品的所属公司、价格和许可证，并查看注明日期的来源。",
+          "url": "https://github.com/robertkeus/altworthy-mcp",
+          "tags": ["☁️", "Search"]
         }
       ]
     },
